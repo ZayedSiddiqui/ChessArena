@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zayed's ChessArena</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <span class="knight">♞</span>
+            Zayed <span class="green">Siddiqui</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#features">Play</a>
+            <a href="#features">Puzzles</a>
+            <a href="#features">Lessons</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <button class="login-btn" id="loginBtn">Login</button>
+            <button class="signup-btn" id="signupBtn">Sign Up</button>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <h1>
+                    Think. Move. <span>Win.</span>
+                </h1>
+
+                <p>
+                    Play chess online, solve puzzles,
+                    and improve your skills!
+                </p>
+
+                <button class="play-btn" id="playBtn">
+                    ▶ Play Now
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features -->
+        <section class="features" id="features">
+
+            <h2>Explore Chess</h2>
+
+            <p class="section-description">
+                Discover different ways to enjoy and learn chess.
+            </p>
+
+            <div class="feature-container">
+
+                <div class="feature-card">
+                    <div class="feature-icon">♟</div>
+                    <h3>Play Online</h3>
+                    <p>Challenge players and enjoy the game of chess.</p>
+                    <button class="feature-btn"
+                        data-feature="Play Online">Explore →</button>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">♞</div>
+                    <h3>Puzzles</h3>
+                    <p>Sharpen your mind with interesting chess puzzles.</p>
+                    <button class="feature-btn"
+                        data-feature="Puzzles">Explore →</button>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">♛</div>
+                    <h3>Lessons</h3>
+                    <p>Learn strategies and improve your chess skills.</p>
+                    <button class="feature-btn"
+                        data-feature="Lessons">Explore →</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Chessboard -->
+        <section class="board-section" id="board">
+
+            <h2>Explore the Chessboard</h2>
+
+            <p>Click any square to select it.</p>
+
+            <div class="chessboard" id="chessboard"></div>
+
+            <p id="boardMessage" class="board-message">
+                Your chessboard is ready.
+            </p>
+
+        </section>
+
+
+        <!-- Call to Action -->
+        <section class="cta">
+
+            <div>
+                <h2>Ready to make your next move?</h2>
+                <p>Explore the world of chess and improve your skills.</p>
+            </div>
+
+            <button id="ctaBtn">Get Started →</button>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>Zayed <span class="green">Siddiqui</span></h2>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#features">Play</a>
+                <a href="#board">Chessboard</a>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Zayed's ChessArena. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
